@@ -21,6 +21,7 @@ Read only the references needed for the task:
 - `references/simulation-and-history.md` — actors, organizations, causal chains, time scales, succession, and offscreen change.
 - `references/context-and-runtime.md` — prompt projections, SillyTavern retrieval, public/private separation, and model profiles.
 - `references/evaluation.md` — hard gates, mutation tests, benchmarks, and human playtest boundaries.
+- `references/anti-patterns-and-donts.md` — hard retrieval, context, persistence, actor, narrative, generation, and release anti-patterns. **Read this whenever the task creates or edits lorebook keys, generated canon, actor promotion, context routing, or long-running world content.**
 
 ## Route domain skills
 
@@ -73,6 +74,8 @@ Construct prompts from views, never raw databases. Rank location or topology rel
 
 For SillyTavern, assign material intentionally among character data, World Info, chat/persona lore, Data Bank, state packets, scripts, and an optional local bridge. Do not stack multiple extensions that own the same state.
 
+Before accepting retrieval design, apply `references/anti-patterns-and-donts.md`: reject common-word/single-character CJK triggers, empty keys, generic role-title collisions, mega-entries, trigger avalanches, unsafe recursion, static-lore-as-current-state assumptions, and unbounded edge-of-world improvisation.
+
 ### 7. Validate adversarially
 
 Run:
@@ -83,6 +86,8 @@ python -X utf8 scripts/validate_package.py --self-test
 ```
 
 Also run project-native tests, domain-specific validators, deterministic replay, save/reload equivalence, context leakage and token tests, long-horizon simulation when applicable, and mutation tests that prove broken packages fail.
+
+Validation must include negative fixtures from `references/anti-patterns-and-donts.md`, not only happy-path schemas.
 
 ### 8. Benchmark without inflating claims
 
