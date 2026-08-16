@@ -21,6 +21,8 @@ Read only the references needed for the task:
 - `references/simulation-and-history.md` — actors, organizations, causal chains, time scales, succession, and offscreen change.
 - `references/context-and-runtime.md` — prompt projections, SillyTavern retrieval, public/private separation, and model profiles.
 - `references/evaluation.md` — hard gates, mutation tests, benchmarks, and human playtest boundaries.
+- `references/runtime-retrieval-hardening.md` — sole runtime ownership, append-only replay, field provenance, and retrieval-key adversarial tests.
+- `references/living-world-ecology.md` — detail tiers, offscreen causality, quiet time, conditional storylets, and long-horizon memory.
 
 ## Route domain skills
 
@@ -82,7 +84,7 @@ python -X utf8 scripts/validate_package.py --package <directory> --strict
 python -X utf8 scripts/validate_package.py --self-test
 ```
 
-Also run project-native tests, domain-specific validators, deterministic replay, save/reload equivalence, context leakage and token tests, long-horizon simulation when applicable, and mutation tests that prove broken packages fail.
+Also run project-native tests, domain-specific validators, deterministic replay from the initial state, save/reload equivalence, runtime-ownership checks, retrieval-key false/true and mutation tests, context leakage and token tests, long-horizon simulation when applicable, and mutation tests that prove broken packages fail.
 
 ### 8. Benchmark without inflating claims
 
